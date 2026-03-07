@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+
+# Random Files
+*.dSYM/
+build/
+.vscode
+PrintStandard.cpp
